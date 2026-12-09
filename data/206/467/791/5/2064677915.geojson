@@ -2,12 +2,12 @@
   "id": 2064677915,
   "type": "Feature",
   "properties": {
-    "date:cessation_lower": "1950-01-01",
-    "date:cessation_upper": "1959-12-31",
-    "date:inception_lower": "1950-01-01",
-    "date:inception_upper": "1959-12-31",
-    "edtf:cessation": "195X",
-    "edtf:inception": "195X",
+    "date:cessation_lower": "1946-01-01",
+    "date:cessation_upper": "1946-12-31",
+    "date:inception_lower": "1946-01-01",
+    "date:inception_upper": "1946-12-31",
+    "edtf:cessation": "1946",
+    "edtf:inception": "1946",
     "geom:area": 2.475047457570636e-7,
     "geom:bbox": "-122.386472,37.616105,-122.385834,37.616611",
     "geom:latitude": 37.61635747477365,
@@ -88,13 +88,16 @@
     "media:source": "sfomuseum",
     "media:status_id": 1,
     "media:uri_template": "https://static.sfomuseum.org/media/206/467/791/5/2064677915_{secret}_{label}.{extention}",
+    "millsfield:aircraft_id": [
+      1159291095
+    ],
     "millsfield:airline_id": [
-      1159285393
+      1159286385
     ],
     "millsfield:category_id": 1511214235,
     "millsfield:collection_id": 1511214203,
     "millsfield:company_id": [
-      1159287531
+      1159293697
     ],
     "millsfield:images_colors": [
       {
@@ -284,6 +287,9 @@
     "wof:country": "XY",
     "wof:created": 1796285961,
     "wof:depicts": [
+      1159286385,
+      1159291095,
+      1159293697,
       2064677909,
       1159285393,
       1159287531
@@ -307,7 +313,7 @@
       }
     ],
     "wof:id": 2064677915,
-    "wof:lastmodified": 1796458761,
+    "wof:lastmodified": 1796804281,
     "wof:name": "model airplane: TWA (Trans World Airlines), Lockheed L-1049 Constellation",
     "wof:parent_id": 2064677909,
     "wof:placetype": "custom",

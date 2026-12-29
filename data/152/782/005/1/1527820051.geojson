@@ -10,14 +10,14 @@
     "edtf:date": "1926-04-01",
     "edtf:inception": "1926-04-01",
     "geom:area": 0,
-    "geom:bbox": "-122.386155,37.616358,-122.386155,37.616358",
-    "geom:latitude": 37.616358,
-    "geom:longitude": -122.386155,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "media:fingerprint": "f1e0da7396b1e4ebb25c0003473e37da18e4da08",
     "media:imagehash_avg": "a:f9e081838337ffff",
     "media:imagehash_diff": "d:4341231767676767",
-    "media:imagetext": "FIRST\nFLIGHT\nCONTRACY\nMIAMI\nHia Cnr.\n12 7\nmiami\nJackm ille.\nAM.\n10\nONUUE\nMi.\n\u003c\nAPR i\n€30A M\n-\n1926\nG\nXer. 6 Cande W Parkes,\n1014 bollege are.,\nAnt hoth,\nTexas.",
+    "media:imagetext": "FIRST\nFLIGHT\nCONTRACY\nMIAMI\nHia Cnr.\n12 7\nmiami\nJackm ille.\nAM.\n10\nONUUE\nMi.\n<\nAPR i\n€30A M\n-\n1926\nG\nXer. 6 Cande W Parkes,\n1014 bollege are.,\nAnt hoth,\nTexas.",
     "media:imagetext_created": 1787947880,
     "media:imagetext_source": "com.apple.visionkit.VNImageRequestHandler#Version 26.6.2 (Build 25G83)",
     "media:medium": "image",
@@ -142,7 +142,7 @@
       }
     ],
     "millsfield:images_texts": [
-      "FIRST\nFLIGHT\nCONTRACY\nMIAMI\nHia Cnr.\n12 7\nmiami\nJackm ille.\nAM.\n10\nONUUE\nMi.\n\u003c\nAPR i\n€30A M\n-\n1926\nG\nXer. 6 Cande W Parkes,\n1014 bollege are.,\nAnt hoth,\nTexas.",
+      "FIRST\nFLIGHT\nCONTRACY\nMIAMI\nHia Cnr.\n12 7\nmiami\nJackm ille.\nAM.\n10\nONUUE\nMi.\n<\nAPR i\n€30A M\n-\n1926\nG\nXer. 6 Cande W Parkes,\n1014 bollege are.,\nAnt hoth,\nTexas.",
       "(SN4 ca\n2002.011.0099\nYAOKSONUT\nsinod\n1:00 P.M.\nAPRIL\n9261\n10\nON\nCAMA",
       "CONTRACT AIR MAIL ROUTE NBR. 10\nMIAMI - JAKSONVILLE\nI0N4\nAPRIL 1 1926\nFLORIDA AIRWAYS Inc\n(Miami, Fort Myers, Tampa, Jacksonville)\nPilots: exMiami- N.W. Potter, ex Tampa - Leonard S. Flo\n123 pounds of air mail departed Miami on the first flight"
     ],
@@ -292,55 +292,45 @@
     "src:geom": "sfomuseum",
     "wof:belongsto": [
       85688637,
-      1511214203,
-      1511214215,
       102191575,
       85922583,
       102527513,
       1511922827,
-      136253057,
-      1511213159,
       85633793,
       102087579,
-      1511214277
+      1159162825,
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
     "wof:country": "US",
     "wof:created": 1578949356,
     "wof:depicts": [
       1511922827
     ],
-    "wof:geomhash": "bd906905ce4be6c0651c90b0fc24804c",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "arcade_id": 1511213159,
-        "building_id": 1511214277,
         "campus_id": 102527513,
-        "concourse_id": 1511214215,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1527820051,
         "image_id": 1527820051,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
-        "media_id": 1527820051,
         "neighbourhood_id": -1,
-        "region_id": 85688637,
-        "venue_id": 1511922827,
-        "wing_id": 1511214203
-      },
-      {
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "custom_id": 1527820051,
-        "empire_id": 136253057,
-        "image_id": 1527820051,
-        "media_id": 1527820051,
-        "venue_id": 1511922827
+        "object_id": 1511922827,
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1527820051,
-    "wof:lastmodified": 1788449729,
+    "wof:lastmodified": 1798577153,
     "wof:name": "airmail flight cover: First airmail flight, CAM-10, Miami - Jacksonville",
     "wof:parent_id": 1511922827,
     "wof:placetype": "custom",
@@ -353,10 +343,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.386155,
-    37.616358,
-    -122.386155,
-    37.616358
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Point","coordinates":[-122.386155,37.616358]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

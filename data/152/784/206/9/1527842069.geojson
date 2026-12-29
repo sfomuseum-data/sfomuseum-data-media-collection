@@ -10,14 +10,14 @@
     "edtf:date": "1938",
     "edtf:inception": "1938",
     "geom:area": 0,
-    "geom:bbox": "-122.386155,37.616358,-122.386155,37.616358",
-    "geom:latitude": 37.616358,
-    "geom:longitude": -122.386155,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "XX",
     "media:fingerprint": "2614fd1f9bc97fdcb12b8e09d85442b5b5e3d7c4",
     "media:imagehash_avg": "a:ff01bcf8f81c003c",
     "media:imagehash_diff": "d:b369797121795d69",
-    "media:imagetext": "PAN AMERICAN\nAIRWAYS SYSTEM\n\u0026 ASSOCIATED LINES\nTIME TABLES\nPAS\nBERMUDA • CUBA • NASSAU\nWEST INDIES • MEXICO\nCENTRAL \u0026 SOUTH AMERICA\nHAWAII • PHILIPPINES\nCHINA • ALASKA\nCorrected to January 15, 1938\nSubiect to change without notice",
+    "media:imagetext": "PAN AMERICAN\nAIRWAYS SYSTEM\n& ASSOCIATED LINES\nTIME TABLES\nPAS\nBERMUDA • CUBA • NASSAU\nWEST INDIES • MEXICO\nCENTRAL & SOUTH AMERICA\nHAWAII • PHILIPPINES\nCHINA • ALASKA\nCorrected to January 15, 1938\nSubiect to change without notice",
     "media:imagetext_created": 1787951216,
     "media:imagetext_source": "com.apple.visionkit.VNImageRequestHandler#Version 26.6.2 (Build 25G83)",
     "media:medium": "image",
@@ -151,7 +151,7 @@
       }
     ],
     "millsfield:images_texts": [
-      "PAN AMERICAN\nAIRWAYS SYSTEM\n\u0026 ASSOCIATED LINES\nTIME TABLES\nPAS\nBERMUDA • CUBA • NASSAU\nWEST INDIES • MEXICO\nCENTRAL \u0026 SOUTH AMERICA\nHAWAII • PHILIPPINES\nCHINA • ALASKA\nCorrected to January 15, 1938\nSubiect to change without notice",
+      "PAN AMERICAN\nAIRWAYS SYSTEM\n& ASSOCIATED LINES\nTIME TABLES\nPAS\nBERMUDA • CUBA • NASSAU\nWEST INDIES • MEXICO\nCENTRAL & SOUTH AMERICA\nHAWAII • PHILIPPINES\nCHINA • ALASKA\nCorrected to January 15, 1938\nSubiect to change without notice",
       "PAN AMERICAN MAKES THE WORLD SMALLER"
     ],
     "millsfield:images_texts_ids": [
@@ -298,20 +298,22 @@
     "sfomuseum:primary_image": 1,
     "src:geom": "sfomuseum",
     "wof:belongsto": [
-      1511214223,
       1511951923,
       102527513,
       102191575,
       85633793,
-      1511213425,
       85922583,
       102087579,
-      1511214277,
-      1511214203,
-      85688637
+      85688637,
+      1159162825,
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "XX",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1578952807,
     "wof:depicts": [
       1159289619,
@@ -320,28 +322,26 @@
       1511951923,
       1159285809
     ],
-    "wof:geomhash": "bd906905ce4be6c0651c90b0fc24804c",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "arcade_id": 1511213425,
-        "building_id": 1511214277,
         "campus_id": 102527513,
-        "concourse_id": 1511214223,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1527842069,
         "image_id": 1527842069,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
-        "media_id": 1527842069,
         "neighbourhood_id": -1,
-        "region_id": 85688637,
-        "venue_id": 1511951923,
-        "wing_id": 1511214203
+        "object_id": 1511951923,
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1527842069,
-    "wof:lastmodified": 1788450045,
+    "wof:lastmodified": 1798577167,
     "wof:name": "timetable: Pan American Airways",
     "wof:parent_id": 1511951923,
     "wof:placetype": "custom",
@@ -354,10 +354,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.386155,
-    37.616358,
-    -122.386155,
-    37.616358
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Point","coordinates":[-122.386155,37.616358]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

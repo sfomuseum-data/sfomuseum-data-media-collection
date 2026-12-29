@@ -10,14 +10,14 @@
     "edtf:date": "1946",
     "edtf:inception": "1946",
     "geom:area": 0,
-    "geom:bbox": "-122.386155,37.616358,-122.386155,37.616358",
-    "geom:latitude": 37.616358,
-    "geom:longitude": -122.386155,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "XX",
     "media:fingerprint": "21ae7bee4a63ae6daf6f34073aaadc7fbbad9fd5",
     "media:imagehash_avg": "a:ffffc1c1c000800f",
     "media:imagehash_diff": "d:e09693311131383f",
-    "media:imagetext": "McCall's\nSTYLE \u0026 BEAUTY\nP A A\nNC88868\nPAA",
+    "media:imagetext": "McCall's\nSTYLE & BEAUTY\nP A A\nNC88868\nPAA",
     "media:imagetext_created": 1787949084,
     "media:imagetext_source": "com.apple.visionkit.VNImageRequestHandler#Version 26.6.2 (Build 25G83)",
     "media:medium": "image",
@@ -176,7 +176,7 @@
       }
     ],
     "millsfield:images_texts": [
-      "McCall's\nSTYLE \u0026 BEAUTY\nP A A\nNC88868\nPAA"
+      "McCall's\nSTYLE & BEAUTY\nP A A\nNC88868\nPAA"
     ],
     "millsfield:images_texts_ids": [
       1527829203
@@ -321,20 +321,22 @@
     "sfomuseum:primary_image": 1,
     "src:geom": "sfomuseum",
     "wof:belongsto": [
-      1511214205,
       1511951177,
       102527513,
       102191575,
       85633793,
-      1511213149,
       85922583,
       102087579,
-      1511214277,
-      1511214203,
-      85688637
+      85688637,
+      1159162825,
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "XX",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1578950804,
     "wof:depicts": [
       1159292981,
@@ -343,28 +345,26 @@
       1511951177,
       1159286839
     ],
-    "wof:geomhash": "bd906905ce4be6c0651c90b0fc24804c",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "arcade_id": 1511213149,
-        "building_id": 1511214277,
         "campus_id": 102527513,
-        "concourse_id": 1511214205,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1527829203,
         "image_id": 1527829203,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
-        "media_id": 1527829203,
         "neighbourhood_id": -1,
-        "region_id": 85688637,
-        "venue_id": 1511951177,
-        "wing_id": 1511214203
+        "object_id": 1511951177,
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1527829203,
-    "wof:lastmodified": 1788449857,
+    "wof:lastmodified": 1798577159,
     "wof:name": "advertisement: Pan American World Airways, Lockheed Constellation",
     "wof:parent_id": 1511951177,
     "wof:placetype": "custom",
@@ -377,10 +377,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.386155,
-    37.616358,
-    -122.386155,
-    37.616358
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Point","coordinates":[-122.386155,37.616358]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

@@ -8,10 +8,10 @@
     "date:inception_upper": "1948-12-31",
     "edtf:cessation": "1948~",
     "edtf:inception": "1948~",
-    "geom:area": 2.477324999997507e-7,
-    "geom:bbox": "-122.386472,37.616105,-122.385834,37.616611",
-    "geom:latitude": 37.61635756125121,
-    "geom:longitude": -122.38615532866096,
+    "geom:area": 0,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "media:fingerprint": "42d3c4baecd5e9afa373a8ccf525c44933396ae6",
     "media:imagehash_avg": "a:ffc3c38d818181ff",
     "media:imagehash_diff": "d:4f0f0f1167171717",
@@ -146,7 +146,7 @@
     ],
     "millsfield:images_texts": [
       "SEATTLE\nSpokane\nEphratae\nMoses Lake\nRICHLAND\nYAKIMA\nVancouver - - ----\nKENNEWICK\n• PASCO\nWALLA\nWALLA\nPortland\nRoutes in Operation\nRoutes Proposed\nINLAND AIRWAYS\nServing the State af\nWashington with Dependable\nAirline Service",
-      "WALLA WALLA\nINLAND AIRWAYS, MAIN OFFICES •\n•\nWORLD WIDE TRAVEL SERVICE •\nMARCUS WHITMAN HOTEL\n4650\n2246\n3111\nSEATTLE\nINLAND AIRWAYS, BOEING FIELD •\nWHERE-TO-GO TRAVEL SERVICE\nL\u0026D TRAVEL SERVICE • •\nRA 2822\n• EL 3065\n• MA 8442\nYAKIMA\nINLAND AIRWAYS, AIRPORT •\nNIGHT PHONE • • • • •\nDONNELLY HOTEL\n2-7091\n7370\n4131\nKENNEWICK\nINLAND AIRWAYS, VISTA FIELD\n6361\nPASCO\nAKER'S TRAVEL SERVICE •\n3412\nRICHLAND\nDESERT INN HOTEL\n• •\n•\nKAYMAX TRAVEL SERVICE\nTACOMA •\n•\n•\nMA 0169\nOR\nBREMERTON\n•\nEVERETT •\nOLYMPIA\n•\nBELLINGHAM\n•\n•\nPORT ANGELES\nABERDEEN\n•\nVANCOUVER •\n860\n498\nGL 9603\n2996\nMA 1150\n6226\n296\n1971\n842\n465\nInland Airways is an Intra-State Airline\nInterline Tickets are neither sold nor accepted\nTickets must be purchased from Station Agent or\nAuthorized Travel Agent."
+      "WALLA WALLA\nINLAND AIRWAYS, MAIN OFFICES •\n•\nWORLD WIDE TRAVEL SERVICE •\nMARCUS WHITMAN HOTEL\n4650\n2246\n3111\nSEATTLE\nINLAND AIRWAYS, BOEING FIELD •\nWHERE-TO-GO TRAVEL SERVICE\nL&D TRAVEL SERVICE • •\nRA 2822\n• EL 3065\n• MA 8442\nYAKIMA\nINLAND AIRWAYS, AIRPORT •\nNIGHT PHONE • • • • •\nDONNELLY HOTEL\n2-7091\n7370\n4131\nKENNEWICK\nINLAND AIRWAYS, VISTA FIELD\n6361\nPASCO\nAKER'S TRAVEL SERVICE •\n3412\nRICHLAND\nDESERT INN HOTEL\n• •\n•\nKAYMAX TRAVEL SERVICE\nTACOMA •\n•\n•\nMA 0169\nOR\nBREMERTON\n•\nEVERETT •\nOLYMPIA\n•\nBELLINGHAM\n•\n•\nPORT ANGELES\nABERDEEN\n•\nVANCOUVER •\n860\n498\nGL 9603\n2996\nMA 1150\n6226\n296\n1971\n842\n465\nInland Airways is an Intra-State Airline\nInterline Tickets are neither sold nor accepted\nTickets must be purchased from Station Agent or\nAuthorized Travel Agent."
     ],
     "millsfield:images_texts_ids": [
       1763241461,
@@ -299,36 +299,39 @@
       85922583,
       1763240721,
       85688637,
-      1159160869
+      1729828959,
+      554784711
     ],
-    "wof:country": "XY",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1646902076,
     "wof:depicts": [
       1763240721,
       1159285911,
       1159288597
     ],
-    "wof:geomhash": "ed7c2ab3547fc3916b5edc33488deaa7",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1763241461,
         "image_id": 1763241461,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1763240721,
-        "region_id": 85688637,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1763241461,
-    "wof:lastmodified": 1788451002,
+    "wof:lastmodified": 1798577205,
     "wof:name": "timetable: Inland Airways, pocket schedule",
     "wof:parent_id": 1763240721,
     "wof:placetype": "custom",
@@ -340,10 +343,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.386472,
-    37.616105,
-    -122.385834,
-    37.616611
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Polygon","coordinates":[[[-122.386472,37.616318],[-122.386435,37.616233],[-122.386376,37.616178],[-122.386301,37.616131],[-122.386161,37.616105],[-122.386022,37.616131],[-122.385914,37.616186],[-122.385855,37.616267],[-122.385834,37.616369],[-122.385871,37.616467],[-122.385941,37.616543],[-122.386054,37.616603],[-122.386183,37.616611],[-122.386306,37.616573],[-122.386419,37.616509],[-122.386467,37.616411],[-122.386472,37.616318]]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

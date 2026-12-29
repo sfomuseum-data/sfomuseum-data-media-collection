@@ -10,9 +10,9 @@
     "edtf:date": "1939-03-13",
     "edtf:inception": "1939-03-13",
     "geom:area": 0,
-    "geom:bbox": "-122.386155,37.616357,-122.386155,37.616357",
-    "geom:latitude": 37.616357,
-    "geom:longitude": -122.386155,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "XX",
     "media:fingerprint": "3d96eafa186684235861f8738d8397d81be81704",
     "media:imagehash_avg": "a:007e7efefe7efe00",
@@ -166,7 +166,7 @@
     ],
     "millsfield:images_texts": [
       "146.00",
-      "JLU. HAN\nTHE BOSING CLIPPER INAUGURAL FLIGHT\n1039\nVIA AIR MAIL\nSAN FRA\nHONG KONG\nSAMANILA\nParfic. (secan\nMARWAY\nSAN FRANCISC\nWAKE\nGUAM\nBORGEBLU, MIDWAY, WAKE. GUAM, MANILA, HONG KONG AND RETURN\nCACHET BY THE STAMP CLUB OF\nThetanulılt\nAduertiser\nMiss mimi Lebo,\nc/o Mr. Dan Lebo,\nGantner \u0026 Mattern Co.,\nFirst \u0026 Mission Sts.,\nSAN FRANCISCO, CALLE"
+      "JLU. HAN\nTHE BOSING CLIPPER INAUGURAL FLIGHT\n1039\nVIA AIR MAIL\nSAN FRA\nHONG KONG\nSAMANILA\nParfic. (secan\nMARWAY\nSAN FRANCISC\nWAKE\nGUAM\nBORGEBLU, MIDWAY, WAKE. GUAM, MANILA, HONG KONG AND RETURN\nCACHET BY THE STAMP CLUB OF\nThetanulılt\nAduertiser\nMiss mimi Lebo,\nc/o Mr. Dan Lebo,\nGantner & Mattern Co.,\nFirst & Mission Sts.,\nSAN FRANCISCO, CALLE"
     ],
     "millsfield:images_texts_ids": [
       1763388593,
@@ -311,19 +311,21 @@
     "sfomuseum:primary_image": 0,
     "src:geom": "sfomuseum",
     "wof:belongsto": [
-      1511213159,
-      1511214277,
       102527513,
-      1511214215,
       102191575,
       85633793,
       102087579,
       85922583,
       1511950225,
       85688637,
-      1511214207
+      1159162825,
+      1729828959,
+      554784711
     ],
-    "wof:country": "XX",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1648798945,
     "wof:depicts": [
       1159284991,
@@ -331,28 +333,26 @@
       1159293593,
       1511950225
     ],
-    "wof:geomhash": "30c8a918561c84bb2daa2b97fc7c5353",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "arcade_id": 1511213159,
-        "building_id": 1511214277,
         "campus_id": 102527513,
-        "concourse_id": 1511214215,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1763388593,
         "image_id": 1763388593,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511950225,
-        "region_id": 85688637,
-        "venue_id": 1511950225,
-        "wing_id": 1511214207
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1763388593,
-    "wof:lastmodified": 1788451121,
+    "wof:lastmodified": 1798577210,
     "wof:name": "airmail flight cover: Pan American Airways, Boeing 314",
     "wof:parent_id": 1511950225,
     "wof:placetype": "custom",
@@ -364,10 +364,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.386155,
-    37.616357,
-    -122.386155,
-    37.616357
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Point","coordinates":[-122.386155,37.616357]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

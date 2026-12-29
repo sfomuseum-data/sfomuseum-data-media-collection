@@ -8,10 +8,10 @@
     "date:inception_upper": "1979-12-31",
     "edtf:cessation": "197X",
     "edtf:inception": "197X",
-    "geom:area": 2.477324999997507e-7,
-    "geom:bbox": "-122.386472,37.616105,-122.385834,37.616611",
-    "geom:latitude": 37.61635756125121,
-    "geom:longitude": -122.38615532866096,
+    "geom:area": 0,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "media:fingerprint": "6ebb7db00f7a59ed272b5ad23cf3ebc726f1c970",
     "media:imagehash_avg": "a:8921a7078f8f8f8f",
     "media:imagehash_diff": "d:5b4b4c6c6d39383c",
@@ -133,7 +133,7 @@
       }
     ],
     "millsfield:images_texts": [
-      "Hourly departures between\nOakland Int'l and San Francisco Int'l\nSTOL AIR\nAlso connecting Santa Rosa, Concord,\nNapa/Vallejo, \u0026 Novato/San Rafael\nto San Francisco International Airport\nSTAL AIRI\nCOMMUTER",
+      "Hourly departures between\nOakland Int'l and San Francisco Int'l\nSTOL AIR\nAlso connecting Santa Rosa, Concord,\nNapa/Vallejo, & Novato/San Rafael\nto San Francisco International Airport\nSTAL AIRI\nCOMMUTER",
       "The 16-passenger Britten-Norman \"Trislander\" pictured on the front is the latest addition\nto the Stol Air Commuter fleet. Stol Air, the first airline in the United States to fly the roomy\nand comfortable \"Trislander,\" will be flying this exciting airplane in their new route between\nOakland and San Francisco.\nFlt. No.\n560\n570\n580\n590\n501\n511\n521\n531\n541\n551\n561\n571\n581\n591\n500\nOakland to San Francisco\n$16.20\nDeparts\n6:00am\n7:00am\n8:00am\n9:00am\n10:00am\n11:00am\n12:00Noon\n1:00pm\n2:00pm\n3:00pm\n4:00pm\n5:00pm\n6:00pm\n7:00pm\n8:00pm\nArrives\n6:15am\n7:15am\n8:15am\n9:15am\n10:15am\n11:15am\n12:15pm\n1:15pm\n2:15pm\n3:15pm\n4:15pm\n5:15pm\n6:15pm\n7:15pm\n8:15pm\nFrequency\nM-F\nM-F\nDaily\nEx Sa\nDaily\nDaily\nDaily\nDaily\nEx Sa\nDaily\nEx Sa\nDaily\nEx Sa\nDaily\nM-F\nFlt. No.\n660\n670\n680\n690\n601\n611\n621\n631\n641\n651\n661\n671\n681\n691\n600\nSan Francisco to Oakland\n$16.20\nDeparts\n6:30am\n7:30am\n8:30am\n9:30am\n10:30am\n11:30am\n12:30pm\n1:30pm\n2:30pm\n3:30pm\n4:30pm\n5:30pm\n6:30pm\n7:30pm\n9:00pm\nArrives\n6:45am\n7:45am\n8:45am\n9:45am\n10:45am\n11:45am\n12:45pm\n1:45pm\n2:45pm\n3:45pm\n4:45pm\n5:45pm\n6:45pm\n7:45pm\n9:15pm\nRESERVATIONS\n800-862-4660\npassenger check-in:\nSan Francisco - TWA Gate 53A\nOakland - TWA Ticket Counter\nFrequency\nM-F\nM-F\nDaily\nEx Sa\nDaily\nDaily\nDaily\nDaily\nEx Sa\nDaily\nEx Sa\nDaily\nEx Sa\nDaily\nM-F\nPOST\n*ARD\n62\n.. i\nTO:\n2015166.2549"
     ],
     "millsfield:images_texts_ids": [
@@ -287,9 +287,13 @@
       85922583,
       1762696149,
       85688637,
-      1159160869
+      1729828959,
+      554784711
     ],
-    "wof:country": "XY",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1641351241,
     "wof:depicts": [
       1159294295,
@@ -297,27 +301,26 @@
       1159286127,
       1159293253
     ],
-    "wof:geomhash": "ed7c2ab3547fc3916b5edc33488deaa7",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762713707,
         "image_id": 1762713707,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762696149,
-        "region_id": 85688637,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762713707,
-    "wof:lastmodified": 1788450669,
+    "wof:lastmodified": 1798577192,
     "wof:name": "postcard: Stol Air Commuter, Britten-Norman “Trislander”",
     "wof:parent_id": 1762696149,
     "wof:placetype": "custom",
@@ -329,10 +332,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.386472,
-    37.616105,
-    -122.385834,
-    37.616611
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Polygon","coordinates":[[[-122.386472,37.616318],[-122.386435,37.616233],[-122.386376,37.616178],[-122.386301,37.616131],[-122.386161,37.616105],[-122.386022,37.616131],[-122.385914,37.616186],[-122.385855,37.616267],[-122.385834,37.616369],[-122.385871,37.616467],[-122.385941,37.616543],[-122.386054,37.616603],[-122.386183,37.616611],[-122.386306,37.616573],[-122.386419,37.616509],[-122.386467,37.616411],[-122.386472,37.616318]]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

@@ -10,9 +10,9 @@
     "edtf:date": "2001",
     "edtf:inception": "2001",
     "geom:area": 0,
-    "geom:bbox": "7.267284,49.945918,7.267284,49.945918",
-    "geom:latitude": 49.945918,
-    "geom:longitude": 7.267284,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "",
     "media:fingerprint": "cd86867cdbb9ee1bdae75d056094424fe6d08916",
     "media:imagehash_avg": "a:7effff7e7e040000",
@@ -326,15 +326,13 @@
       85922583,
       1511926561,
       85688637,
-      1159160869,
-      102549057,
-      102191581,
-      85633111,
-      102063601,
-      101907073,
-      85682491
+      1729828959,
+      554784711
     ],
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1649404581,
     "wof:depicts": [
       1159289819,
@@ -345,38 +343,26 @@
       1511926561,
       1159293593
     ],
-    "wof:geomhash": "44be089feec7c5122a95ff58a62cb165",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1763443495,
         "image_id": 1763443495,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511926561,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102549057,
-        "continent_id": 102191581,
-        "country_id": 85633111,
-        "county_id": 102063601,
-        "custom_id": 1763443495,
-        "image_id": 1763443495,
-        "locality_id": 101907073,
-        "object_id": 1511926561,
-        "region_id": 85682491
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1763443495,
-    "wof:lastmodified": 1788451176,
+    "wof:lastmodified": 1798577212,
     "wof:name": "slide: Royal Air Maroc, Boeing 737-600, Frankfurt Airport (FRA)",
     "wof:parent_id": 1511926561,
     "wof:placetype": "custom",
@@ -388,10 +374,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    7.267284,
-    49.945918,
-    7.267284,
-    49.945918
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[7.267284,49.945918]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

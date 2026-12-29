@@ -10,14 +10,14 @@
     "edtf:date": "1981",
     "edtf:inception": "1981",
     "geom:area": 0,
-    "geom:bbox": "-122.386155,37.616358,-122.386155,37.616358",
-    "geom:latitude": 37.616358,
-    "geom:longitude": -122.386155,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "XX",
     "media:fingerprint": "cbb837dff81358df42c0f11127447ec07a6b04cb",
     "media:imagehash_avg": "a:c3c3c3c7c7c3e7e7",
     "media:imagehash_diff": "d:0f1e0e0e0e0e0e1e",
-    "media:imagetext": "CONTINENTAL\nAIRLINES\nSystem Timetable\nEffective Sept. 15, 1981\nNew Service To\nSALT LAKE CITY\nStarts Sept. 15\nNon-Stop Service from\nHOUSTON\nTO\nSAN FRANCISCO\n\u0026\nNEW ORLEANS\nStarts Oct. 1\nNew Service To\nPENSACOLA\nStarts Oct. 1",
+    "media:imagetext": "CONTINENTAL\nAIRLINES\nSystem Timetable\nEffective Sept. 15, 1981\nNew Service To\nSALT LAKE CITY\nStarts Sept. 15\nNon-Stop Service from\nHOUSTON\nTO\nSAN FRANCISCO\n&\nNEW ORLEANS\nStarts Oct. 1\nNew Service To\nPENSACOLA\nStarts Oct. 1",
     "media:imagetext_created": 1787950093,
     "media:imagetext_source": "com.apple.visionkit.VNImageRequestHandler#Version 26.6.2 (Build 25G83)",
     "media:medium": "image",
@@ -148,7 +148,7 @@
       }
     ],
     "millsfield:images_texts": [
-      "CONTINENTAL\nAIRLINES\nSystem Timetable\nEffective Sept. 15, 1981\nNew Service To\nSALT LAKE CITY\nStarts Sept. 15\nNon-Stop Service from\nHOUSTON\nTO\nSAN FRANCISCO\n\u0026\nNEW ORLEANS\nStarts Oct. 1\nNew Service To\nPENSACOLA\nStarts Oct. 1"
+      "CONTINENTAL\nAIRLINES\nSystem Timetable\nEffective Sept. 15, 1981\nNew Service To\nSALT LAKE CITY\nStarts Sept. 15\nNon-Stop Service from\nHOUSTON\nTO\nSAN FRANCISCO\n&\nNEW ORLEANS\nStarts Oct. 1\nNew Service To\nPENSACOLA\nStarts Oct. 1"
     ],
     "millsfield:images_texts_ids": [
       1527836511
@@ -296,45 +296,45 @@
       102191575,
       102527513,
       102087579,
-      1511214203,
-      1511213425,
-      1511214277,
       1511932445,
-      1511214223,
       85633793,
       85688637,
-      85922583
+      85922583,
+      1159162825,
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "XX",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1578951941,
     "wof:depicts": [
       1360700741,
       1159284201,
       1511932445
     ],
-    "wof:geomhash": "bd906905ce4be6c0651c90b0fc24804c",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "arcade_id": 1511213425,
-        "building_id": 1511214277,
         "campus_id": 102527513,
-        "concourse_id": 1511214223,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1527836511,
         "image_id": 1527836511,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
-        "media_id": 1527836511,
         "neighbourhood_id": -1,
-        "region_id": 85688637,
-        "venue_id": 1511932445,
-        "wing_id": 1511214203
+        "object_id": 1511932445,
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1527836511,
-    "wof:lastmodified": 1788449952,
+    "wof:lastmodified": 1798577163,
     "wof:name": "timetable: Continental Airlines",
     "wof:parent_id": 1511932445,
     "wof:placetype": "custom",
@@ -347,10 +347,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.386155,
-    37.616358,
-    -122.386155,
-    37.616358
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Point","coordinates":[-122.386155,37.616358]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

@@ -10,14 +10,14 @@
     "edtf:date": "198x",
     "edtf:inception": "198X",
     "geom:area": 0,
-    "geom:bbox": "-122.386155,37.616358,-122.386155,37.616358",
-    "geom:latitude": 37.616358,
-    "geom:longitude": -122.386155,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "XX",
     "media:fingerprint": "c54a317ce09ead69a96dcb22297889d0370577b4",
     "media:imagehash_avg": "a:81e3ff9f83e3e767",
     "media:imagehash_diff": "d:17a78f2b2b8b8f8f",
-    "media:imagetext": "ANA\n(+/)\n(TEAR OFF)\nBF \u003c • OPEN\nB\u003c • OPEN\nI FOLD\nFOLD\nAFTER USE FOLD AT DOTTED LINE FOLD AT DOTTED LINE®\nACE\n1998.157.041",
+    "media:imagetext": "ANA\n(+/)\n(TEAR OFF)\nBF < • OPEN\nB< • OPEN\nI FOLD\nFOLD\nAFTER USE FOLD AT DOTTED LINE FOLD AT DOTTED LINE®\nACE\n1998.157.041",
     "media:imagetext_created": 1787948356,
     "media:imagetext_source": "com.apple.visionkit.VNImageRequestHandler#Version 26.6.2 (Build 25G83)",
     "media:medium": "image",
@@ -148,8 +148,8 @@
       }
     ],
     "millsfield:images_texts": [
-      "ANA\n(+/)\n(TEAR OFF)\nBF \u003c • OPEN\nB\u003c • OPEN\nI FOLD\nFOLD\nAFTER USE FOLD AT DOTTED LINE FOLD AT DOTTED LINE®\nACE\n1998.157.041",
-      "ANA\n(TEAR OFF)\n* \u003c •OPEN\n* \u003c •OPEN\nIN CASE OF MOTION SICKNESS\nANA"
+      "ANA\n(+/)\n(TEAR OFF)\nBF < • OPEN\nB< • OPEN\nI FOLD\nFOLD\nAFTER USE FOLD AT DOTTED LINE FOLD AT DOTTED LINE®\nACE\n1998.157.041",
+      "ANA\n(TEAR OFF)\n* < •OPEN\n* < •OPEN\nIN CASE OF MOTION SICKNESS\nANA"
     ],
     "millsfield:images_texts_ids": [
       1527823561,
@@ -301,36 +301,42 @@
       85633793,
       85922583,
       102087579,
-      1511214277,
-      85688637
+      85688637,
+      1159162825,
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "XX",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1578949920,
     "wof:depicts": [
       1511908433,
       1159287625,
       1159283875
     ],
-    "wof:geomhash": "bd906905ce4be6c0651c90b0fc24804c",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": 1511214277,
         "campus_id": 102527513,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1527823561,
         "image_id": 1527823561,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
-        "media_id": 1527823561,
         "neighbourhood_id": -1,
-        "region_id": 85688637,
-        "venue_id": 1511908433
+        "object_id": 1511908433,
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1527823561,
-    "wof:lastmodified": 1788449777,
+    "wof:lastmodified": 1798577155,
     "wof:name": "airsickness bag: ANA (All Nippon Airways)",
     "wof:parent_id": 1511908433,
     "wof:placetype": "custom",
@@ -343,10 +349,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.386155,
-    37.616358,
-    -122.386155,
-    37.616358
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Point","coordinates":[-122.386155,37.616358]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

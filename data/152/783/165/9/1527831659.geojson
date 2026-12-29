@@ -10,9 +10,9 @@
     "edtf:date": "1965~",
     "edtf:inception": "1965~",
     "geom:area": 0,
-    "geom:bbox": "-122.806017,38.510830,-122.806017,38.510830",
-    "geom:latitude": 38.51083,
-    "geom:longitude": -122.806017,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "georef:depicted": [
       {
         "georef:label": "location",
@@ -311,12 +311,19 @@
       102191575,
       85633793,
       85688637,
-      102533507,
-      102081671,
-      85848367
+      102527513,
+      1159162825,
+      102087579,
+      1729828959,
+      85922583,
+      1511955857,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "XX",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1578951185,
     "wof:depicts": [
       1159284989,
@@ -325,22 +332,26 @@
       1159289653,
       1159293593
     ],
-    "wof:geomhash": "a53d25779ec6daed32acfc94c77eb868",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "campus_id": 102533507,
+        "campus_id": 102527513,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
-        "county_id": 102081671,
+        "county_id": 102087579,
         "custom_id": 1527831659,
         "image_id": 1527831659,
-        "locality_id": -1,
-        "neighbourhood_id": 85848367,
+        "liminal_id": 1729828959,
+        "locality_id": 85922583,
+        "neighbourhood_id": -1,
+        "object_id": 1511955857,
+        "postalcode_id": 554784711,
         "region_id": 85688637
       }
     ],
     "wof:id": 1527831659,
-    "wof:lastmodified": 1788449880,
+    "wof:lastmodified": 1798577160,
     "wof:name": "photograph: Pan American World Airways, Boeing 707",
     "wof:parent_id": 1511955857,
     "wof:placetype": "custom",
@@ -353,10 +364,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.806017,
-    38.51083,
-    -122.806017,
-    38.51083
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.806017,38.51083]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

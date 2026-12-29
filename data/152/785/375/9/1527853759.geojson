@@ -10,9 +10,9 @@
     "edtf:date": "1935-04-16",
     "edtf:inception": "1935-04-16",
     "geom:area": 0,
-    "geom:bbox": "-157.837169,21.330576,-122.273474,37.754780",
-    "geom:latitude": 29.542678,
-    "geom:longitude": -140.0553215,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "georef:depicted": [
       {
         "georef:label": "postmark",
@@ -353,43 +353,45 @@
       102191575,
       85633793,
       85688637,
-      102085417,
-      85937601,
-      85688671,
-      102086959,
-      85921923
+      102527513,
+      1159162825,
+      102087579,
+      1729828959,
+      85922583,
+      1511954455,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "XX",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1578954716,
     "wof:depicts": [
       1511954455,
       1159286839,
       1159284991
     ],
-    "wof:geomhash": "b0e5d4f1f26957d5264224f4a783d1bd",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
+        "campus_id": 102527513,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
-        "county_id": 102085417,
+        "county_id": 102087579,
         "custom_id": 1527853759,
         "image_id": 1527853759,
-        "locality_id": 85937601,
-        "region_id": 85688671
-      },
-      {
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102086959,
-        "custom_id": 1527853759,
-        "image_id": 1527853759,
-        "locality_id": 85921923,
+        "liminal_id": 1729828959,
+        "locality_id": 85922583,
+        "neighbourhood_id": -1,
+        "object_id": 1511954455,
+        "postalcode_id": 554784711,
         "region_id": 85688637
       }
     ],
     "wof:id": 1527853759,
-    "wof:lastmodified": 1788450218,
+    "wof:lastmodified": 1798577174,
     "wof:name": "airmail flight cover: Pan American Airways, first Pacific survey flight, California - Hawaii and return route",
     "wof:parent_id": 1511954455,
     "wof:placetype": "custom",
@@ -402,10 +404,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -157.837169,
-    21.330576,
-    -122.273474,
-    37.75478
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-157.837169,21.330576],[-122.273474,37.75478]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

@@ -10,9 +10,9 @@
     "edtf:date": "1956",
     "edtf:inception": "1956",
     "geom:area": 0,
-    "geom:bbox": "-122.386155,37.616358,-122.386155,37.616358",
-    "geom:latitude": 37.616358,
-    "geom:longitude": -122.386155,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "XX",
     "media:fingerprint": "fb1714474781922d6a385dcec561257becc3f946",
     "media:imagehash_avg": "a:00bde3c3c18181ff",
@@ -148,7 +148,7 @@
       }
     ],
     "millsfield:images_texts": [
-      "EFFECTIVE DATE 1st FEBRUARY, 1956\nQANTAS\nTIMETABLE\nSCHEDULES \u0026 FARES\nSUPER CONSTELLATION SERVICE\nCONTINENTS\nLINKING\nQANTAS EMPIRE AIRWAYS",
+      "EFFECTIVE DATE 1st FEBRUARY, 1956\nQANTAS\nTIMETABLE\nSCHEDULES & FARES\nSUPER CONSTELLATION SERVICE\nCONTINENTS\nLINKING\nQANTAS EMPIRE AIRWAYS",
       "FLY\nQANTAS -THERE'S A WORLD OF DIFFERENCE\nTO MONTREAL\nTO NEW YORK\nZURICH\nROME\nCAIRO\nKHARTOUM\nENTEBBE\nLONDON\n• FRANKFURT\nBEIRUT\nKARACHI\nCALCUTTA\nBOMBAY•\nCOLOMBO\n• NAIROBI\nHONG KONG\n•BANGKOK\nSINGAPORE\nDJAKARTA\nCOCOS IS.\nLIVINGSTONE Q\nJOHANNESBURG\nMAURITIUS\nPERTH\nIWAKUNI\nHONOLULU\nMANILA\n• LABUAN\nHOLLANDIA O\nMADANG\nPORT MORESBY\nMANUS ISLAND\n• KAVIENG\n(RABAUL\nLOBUKA\nCANTON IS.\n• HONIARA\nDARWIN\nFIJI\nSAMOA\nCAIRNS C\nTOWNSVILLE •\nNOUMEA O\n-O TAHITI\nOTONGA\nCOOK IS\nBRISBANE\nNORFOLK ISLAND\nADELAIDE\nMELBOURNE\n• SYDNEY\nTRULY AUCKLAND\nLegend\nQANTAS SERVICES\nCONNECTING SERVICES\nCHRISTCHURCH\nQANTAS EMPIRE AIRWAYS\nLIMITED IN\nASSOCIATION WITH B.O.A.C. AND TEAL\nTO LONDON\n• TOKYO\nVANCOUVER\nSAN FRANCISCO\nCONNECTING\nSERVICES\nOLOS ANGELES\nMONTREAL\nBOSTON\n8\nNEW YORK"
     ],
     "millsfield:images_texts_ids": [
@@ -295,20 +295,22 @@
     "sfomuseum:primary_image": 0,
     "src:geom": "sfomuseum",
     "wof:belongsto": [
-      1511214223,
       1511938019,
       102527513,
       102191575,
       85633793,
-      1511213425,
       85922583,
       102087579,
-      1511214277,
-      1511214203,
-      85688637
+      85688637,
+      1159162825,
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "XX",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1578954180,
     "wof:depicts": [
       1159287479,
@@ -316,28 +318,26 @@
       1511938019,
       1159285043
     ],
-    "wof:geomhash": "bd906905ce4be6c0651c90b0fc24804c",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "arcade_id": 1511213425,
-        "building_id": 1511214277,
         "campus_id": 102527513,
-        "concourse_id": 1511214223,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1527850379,
         "image_id": 1527850379,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
-        "media_id": 1527850379,
         "neighbourhood_id": -1,
-        "region_id": 85688637,
-        "venue_id": 1511938019,
-        "wing_id": 1511214203
+        "object_id": 1511938019,
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1527850379,
-    "wof:lastmodified": 1788450175,
+    "wof:lastmodified": 1798577172,
     "wof:name": "timetable: Qantas Airways",
     "wof:parent_id": 1511938019,
     "wof:placetype": "custom",
@@ -350,10 +350,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.386155,
-    37.616358,
-    -122.386155,
-    37.616358
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Point","coordinates":[-122.386155,37.616358]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

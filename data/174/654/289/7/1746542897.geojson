@@ -8,10 +8,10 @@
     "date:inception_upper": "1990-12-31",
     "edtf:cessation": "1990",
     "edtf:inception": "1990",
-    "geom:area": 2.477324999997507e-7,
-    "geom:bbox": "-122.386472,37.616105,-122.385834,37.616611",
-    "geom:latitude": 37.61635756125121,
-    "geom:longitude": -122.38615532866096,
+    "geom:area": 0,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "media:fingerprint": "c4000b900ce48984b5f163bfc5080a61d6925ceb",
     "media:imagehash_avg": "a:00fefee2e6e6c280",
     "media:imagehash_diff": "d:06128e868e8e0626",
@@ -146,7 +146,7 @@
     ],
     "millsfield:images_texts": [
       "2\nSAS TIMETABLE\nWORLDWIDE\nEFFECTIVE FROM JUNE 01, 1990\nLONDON\nHEATHROW\nAIRPORT\nEFFECTIVE 27 JUNE,\nSAS WILL OPERATE TO/FROM\nTERMINAL 3\nINSTEAD OF TERMINAL 2\nNEW\nNONSTOP\nCOPENHAGEN\nSINGAPORE\nMISAS\nThe Businessman's Airline",
-      "\"I need a car that is excellent for both business\nand the family: that's smart, safe and roomy\".\nEXECUTIVE\nCaring for the\nways been inte\ngral to the way we con-\nare one of the few lucky\nceive, design, make and\nwho can purchase a tax-\nservice our cars.\nfree Volvo, discover the\nWhether you are buying\nbest. Discover the new\nthrough a local agent or Volvo 760.\nA Safer Car For People Who Care\nFor more information please contact Volvo Tourist \u0026 Diplomat Sales.\nNo 1 Customer Avenue, S-405 08 Göteborg, Sweden. + 46 31 59 13 00.\nVOLVO\nWIISAS\nThe Businessman's Airline\nLitho in Norway by Harald Lyche \u0026 Co. A.s\nSTOHM 47"
+      "\"I need a car that is excellent for both business\nand the family: that's smart, safe and roomy\".\nEXECUTIVE\nCaring for the\nways been inte\ngral to the way we con-\nare one of the few lucky\nceive, design, make and\nwho can purchase a tax-\nservice our cars.\nfree Volvo, discover the\nWhether you are buying\nbest. Discover the new\nthrough a local agent or Volvo 760.\nA Safer Car For People Who Care\nFor more information please contact Volvo Tourist & Diplomat Sales.\nNo 1 Customer Avenue, S-405 08 Göteborg, Sweden. + 46 31 59 13 00.\nVOLVO\nWIISAS\nThe Businessman's Airline\nLitho in Norway by Harald Lyche & Co. A.s\nSTOHM 47"
     ],
     "millsfield:images_texts_ids": [
       1746542897,
@@ -299,36 +299,39 @@
       85922583,
       1746542785,
       85688637,
-      1159160869
+      1729828959,
+      554784711
     ],
-    "wof:country": "XY",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1635370203,
     "wof:depicts": [
       1159285129,
       1159287667,
       1746542785
     ],
-    "wof:geomhash": "ed7c2ab3547fc3916b5edc33488deaa7",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1746542897,
         "image_id": 1746542897,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1746542785,
-        "region_id": 85688637,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1746542897,
-    "wof:lastmodified": 1788450325,
+    "wof:lastmodified": 1798577179,
     "wof:name": "timetable: Scandinavian Airlines System (SAS)",
     "wof:parent_id": 1746542785,
     "wof:placetype": "custom",
@@ -340,10 +343,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.386472,
-    37.616105,
-    -122.385834,
-    37.616611
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Polygon","coordinates":[[[-122.386472,37.616318],[-122.386435,37.616233],[-122.386376,37.616178],[-122.386301,37.616131],[-122.386161,37.616105],[-122.386022,37.616131],[-122.385914,37.616186],[-122.385855,37.616267],[-122.385834,37.616369],[-122.385871,37.616467],[-122.385941,37.616543],[-122.386054,37.616603],[-122.386183,37.616611],[-122.386306,37.616573],[-122.386419,37.616509],[-122.386467,37.616411],[-122.386472,37.616318]]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

@@ -10,14 +10,14 @@
     "edtf:date": "1940-07-18",
     "edtf:inception": "1940-07-18",
     "geom:area": 0,
-    "geom:bbox": "-122.386155,37.616358,-122.386155,37.616358",
-    "geom:latitude": 37.616358,
-    "geom:longitude": -122.386155,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "XX",
     "media:fingerprint": "bf9c46eae6da53baecb45cc6c14eb836925d0eb8",
     "media:imagehash_avg": "a:10f8b13fbfbbdf01",
     "media:imagehash_diff": "d:e3e1636d63533253",
-    "media:imagetext": "New Caledonia To New Zealand\nPOSTE AÉRIENNE\nJERE TRAVERSÉE\nPAR\nPAN AMERICAN\nCLIPPER\nENTRE\nNOUVELLE-CALÉDONIE\nNOUVELLE - ZÉLANDE\n\u0026 COURRIER\nPAN-AMERICAN AIRWAYS\nUM\n8\n4\n2\nNOUVELLE\nALEDONIE\n* DEPEMDANICE\n* NOUVELLE-CALÉDONIE BE\nDÉPENDANCES\nPOSTE AÉRIENNE\nOCEAN\nPOSTES\n9\nVIA AIR MAIL\n-\nian American Hirways co.\nduckland, New Zealand",
+    "media:imagetext": "New Caledonia To New Zealand\nPOSTE AÉRIENNE\nJERE TRAVERSÉE\nPAR\nPAN AMERICAN\nCLIPPER\nENTRE\nNOUVELLE-CALÉDONIE\nNOUVELLE - ZÉLANDE\n& COURRIER\nPAN-AMERICAN AIRWAYS\nUM\n8\n4\n2\nNOUVELLE\nALEDONIE\n* DEPEMDANICE\n* NOUVELLE-CALÉDONIE BE\nDÉPENDANCES\nPOSTE AÉRIENNE\nOCEAN\nPOSTES\n9\nVIA AIR MAIL\n-\nian American Hirways co.\nduckland, New Zealand",
     "media:imagetext_created": 1787949060,
     "media:imagetext_source": "com.apple.visionkit.VNImageRequestHandler#Version 26.6.2 (Build 25G83)",
     "media:medium": "image",
@@ -166,7 +166,7 @@
       }
     ],
     "millsfield:images_texts": [
-      "New Caledonia To New Zealand\nPOSTE AÉRIENNE\nJERE TRAVERSÉE\nPAR\nPAN AMERICAN\nCLIPPER\nENTRE\nNOUVELLE-CALÉDONIE\nNOUVELLE - ZÉLANDE\n\u0026 COURRIER\nPAN-AMERICAN AIRWAYS\nUM\n8\n4\n2\nNOUVELLE\nALEDONIE\n* DEPEMDANICE\n* NOUVELLE-CALÉDONIE BE\nDÉPENDANCES\nPOSTE AÉRIENNE\nOCEAN\nPOSTES\n9\nVIA AIR MAIL\n-\nian American Hirways co.\nduckland, New Zealand"
+      "New Caledonia To New Zealand\nPOSTE AÉRIENNE\nJERE TRAVERSÉE\nPAR\nPAN AMERICAN\nCLIPPER\nENTRE\nNOUVELLE-CALÉDONIE\nNOUVELLE - ZÉLANDE\n& COURRIER\nPAN-AMERICAN AIRWAYS\nUM\n8\n4\n2\nNOUVELLE\nALEDONIE\n* DEPEMDANICE\n* NOUVELLE-CALÉDONIE BE\nDÉPENDANCES\nPOSTE AÉRIENNE\nOCEAN\nPOSTES\n9\nVIA AIR MAIL\n-\nian American Hirways co.\nduckland, New Zealand"
     ],
     "millsfield:images_texts_ids": [
       1527829093
@@ -311,20 +311,22 @@
     "sfomuseum:primary_image": 1,
     "src:geom": "unknown",
     "wof:belongsto": [
-      1511214215,
       1511907245,
       102527513,
       102191575,
       85633793,
-      1511213159,
       85922583,
       102087579,
-      1511214277,
-      1511214203,
-      85688637
+      85688637,
+      1159162825,
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "XX",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1578950787,
     "wof:depicts": [
       1159284991,
@@ -332,28 +334,26 @@
       1511907245,
       1159293593
     ],
-    "wof:geomhash": "bd906905ce4be6c0651c90b0fc24804c",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "arcade_id": 1511213159,
-        "building_id": 1511214277,
         "campus_id": 102527513,
-        "concourse_id": 1511214215,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1527829093,
         "image_id": 1527829093,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
-        "media_id": 1527829093,
         "neighbourhood_id": -1,
-        "region_id": 85688637,
-        "venue_id": 1511907245,
-        "wing_id": 1511214203
+        "object_id": 1511907245,
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1527829093,
-    "wof:lastmodified": 1788449856,
+    "wof:lastmodified": 1798577159,
     "wof:name": "airmail flight cover: Pan American Airways, first airmail flight, Noumea (New Caledonia) - Auckland route",
     "wof:parent_id": 1511907245,
     "wof:placetype": "custom",
@@ -366,10 +366,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.386155,
-    37.616358,
-    -122.386155,
-    37.616358
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Point","coordinates":[-122.386155,37.616358]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

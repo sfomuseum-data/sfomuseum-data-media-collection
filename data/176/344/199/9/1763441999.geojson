@@ -10,9 +10,9 @@
     "edtf:date": "1954",
     "edtf:inception": "1954",
     "geom:area": 0,
-    "geom:bbox": "-122.370943,37.617990,-122.370943,37.617990",
-    "geom:latitude": 37.61799,
-    "geom:longitude": -122.370943,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "media:fingerprint": "a6f153d5e65345d42cb2282b5f8da2d42bf9fa58",
     "media:imagehash_avg": "a:ffff3b01000001a3",
@@ -287,9 +287,11 @@
       1511957765,
       554784711,
       85688637,
-      102085387,
       1159162825,
-      1159160869
+      1729828959
+    ],
+    "wof:controlled": [
+      "wof:hierarchy"
     ],
     "wof:country": "US",
     "wof:created": 1649404232,
@@ -297,49 +299,26 @@
       102527513,
       1511957765
     ],
-    "wof:geomhash": "bf40c3bc435019ba74db5659992d9e04",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
         "campus_id": 102527513,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102087579,
-        "custom_id": 1763441999,
-        "image_id": 1763441999,
-        "locality_id": 85922583,
-        "object_id": 1511957765,
-        "postalcode_id": 554784711,
-        "region_id": 85688637
-      },
-      {
-        "campus_id": 102527513,
-        "continent_id": 102191575,
-        "country_id": 85633793,
-        "county_id": 102085387,
-        "custom_id": 1763441999,
-        "image_id": 1763441999,
-        "object_id": 1511957765,
-        "region_id": 85688637
-      },
-      {
-        "building_id": -1,
-        "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1763441999,
         "image_id": 1763441999,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511957765,
-        "region_id": 85688637,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1763441999,
-    "wof:lastmodified": 1788451151,
+    "wof:lastmodified": 1798577211,
     "wof:name": "photograph: San Francisco International Airport (SFO), fuel service system",
     "wof:parent_id": 1511957765,
     "wof:placetype": "custom",
@@ -351,10 +330,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.370943,
-    37.61799,
-    -122.370943,
-    37.61799
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-122.370943,37.61799]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

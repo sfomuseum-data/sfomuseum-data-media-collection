@@ -8,10 +8,10 @@
     "date:inception_upper": "1978-06-13",
     "edtf:cessation": "1978-06-13",
     "edtf:inception": "1978-06-13",
-    "geom:area": 2.477324999997507e-7,
-    "geom:bbox": "-122.386472,37.616105,-122.385834,37.616611",
-    "geom:latitude": 37.61635756125121,
-    "geom:longitude": -122.38615532866096,
+    "geom:area": 0,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "media:fingerprint": "fbfe2ee9b92061a3ced21c33347729506f4ad57b",
     "media:imagehash_avg": "a:c7c7c380808081ff",
     "media:imagehash_diff": "d:0b0e0f6171714506",
@@ -146,7 +146,7 @@
     ],
     "millsfield:images_texts": [
       "National\nAirlines\nEffective June 13, 1978\nHouston\n5 daily\nnonstops to\nLos Angeles\n\"Watch us shine.\nQUICK REFERENCE SCHEDULE",
-      "National Airlines\nBOSTON\nPROVIDENCE\nNEW YORK\nNEWARK\nPHILADELPHIA\nBALTIMORE\nWASHINGTON'\nSAN FRANCISCO\nOAKLAND/SAN JOSE\nNORFOLK/PORTSMOUTH\nVIRGINIA BEACH/CHESAPEAKE\nNEWPORT NEWS/HAMPTON.\nWILLIAMSBURG/YORKTOWN\nLAS VSGA\nATLANTA\nLOS ANGELES\nONTARIO\nLONG BEACH\nSAN DIEGO\nHOUSTON\n. MOBILE\nPENCACOLA\nPANAMA CITY\nTALLAHASSEE\nNEW ORLEANS\n_TAMPA/ST. PETE \u003e\nCLEARWATER / LAKELAND\nCARACOTA/RRADENTON\nFORT MYERS\nCHARLESTON-\nSAVANNAHI\n4#Ш\n* JACKSONVILE\nDAYTONA BEACH\nORLANDO\nMELBOURNE/CAPE CANAVERAL\n-WEST PALM BEACH\nFT. LAUDERDALE /HOLLYWOOD\nMIANI\nLONDON\nPARIS\nNational Airlines, Inc.\nP.O. Box 592055\nAirport Mail Facility\nMiami, Florida 33159\nReturn Postage Guaranteed\nAMSTERDAM\nFRANKFURT\n20"
+      "National Airlines\nBOSTON\nPROVIDENCE\nNEW YORK\nNEWARK\nPHILADELPHIA\nBALTIMORE\nWASHINGTON'\nSAN FRANCISCO\nOAKLAND/SAN JOSE\nNORFOLK/PORTSMOUTH\nVIRGINIA BEACH/CHESAPEAKE\nNEWPORT NEWS/HAMPTON.\nWILLIAMSBURG/YORKTOWN\nLAS VSGA\nATLANTA\nLOS ANGELES\nONTARIO\nLONG BEACH\nSAN DIEGO\nHOUSTON\n. MOBILE\nPENCACOLA\nPANAMA CITY\nTALLAHASSEE\nNEW ORLEANS\n_TAMPA/ST. PETE >\nCLEARWATER / LAKELAND\nCARACOTA/RRADENTON\nFORT MYERS\nCHARLESTON-\nSAVANNAHI\n4#Ш\n* JACKSONVILE\nDAYTONA BEACH\nORLANDO\nMELBOURNE/CAPE CANAVERAL\n-WEST PALM BEACH\nFT. LAUDERDALE /HOLLYWOOD\nMIANI\nLONDON\nPARIS\nNational Airlines, Inc.\nP.O. Box 592055\nAirport Mail Facility\nMiami, Florida 33159\nReturn Postage Guaranteed\nAMSTERDAM\nFRANKFURT\n20"
     ],
     "millsfield:images_texts_ids": [
       1762713965,
@@ -299,36 +299,39 @@
       85922583,
       1762690533,
       85688637,
-      1159160869
+      1729828959,
+      554784711
     ],
-    "wof:country": "XY",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1641351330,
     "wof:depicts": [
       1762690533,
       1159284841,
       1159288429
     ],
-    "wof:geomhash": "ed7c2ab3547fc3916b5edc33488deaa7",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762713965,
         "image_id": 1762713965,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762690533,
-        "region_id": 85688637,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762713965,
-    "wof:lastmodified": 1788450674,
+    "wof:lastmodified": 1798577193,
     "wof:name": "timetable: National Airlines, quick reference, Houston",
     "wof:parent_id": 1762690533,
     "wof:placetype": "custom",
@@ -340,10 +343,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.386472,
-    37.616105,
-    -122.385834,
-    37.616611
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Polygon","coordinates":[[[-122.386472,37.616318],[-122.386435,37.616233],[-122.386376,37.616178],[-122.386301,37.616131],[-122.386161,37.616105],[-122.386022,37.616131],[-122.385914,37.616186],[-122.385855,37.616267],[-122.385834,37.616369],[-122.385871,37.616467],[-122.385941,37.616543],[-122.386054,37.616603],[-122.386183,37.616611],[-122.386306,37.616573],[-122.386419,37.616509],[-122.386467,37.616411],[-122.386472,37.616318]]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

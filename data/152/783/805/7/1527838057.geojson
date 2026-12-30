@@ -10,14 +10,14 @@
     "edtf:date": "1976",
     "edtf:inception": "1976",
     "geom:area": 0,
-    "geom:bbox": "-122.386155,37.616358,-122.386155,37.616358",
-    "geom:latitude": 37.616358,
-    "geom:longitude": -122.386155,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "US",
     "media:fingerprint": "544ae76c5bbd2424df975a2b7dfc147f4dbcb822",
     "media:imagehash_avg": "a:efefff810101ffff",
     "media:imagehash_diff": "d:0f1531791f1379f9",
-    "media:imagetext": "SFO\nHeLICOPTeR\nTHE BEELINE TO YOUR AIRLINE\nFLIGHT GUIDE \u0026 SCHEDULE\nEFFECTIVE JUNE 1, 1976\nSFO",
+    "media:imagetext": "SFO\nHeLICOPTeR\nTHE BEELINE TO YOUR AIRLINE\nFLIGHT GUIDE & SCHEDULE\nEFFECTIVE JUNE 1, 1976\nSFO",
     "media:imagetext_created": 1787950405,
     "media:imagetext_source": "com.apple.visionkit.VNImageRequestHandler#Version 26.6.2 (Build 25G83)",
     "media:medium": "image",
@@ -176,7 +176,7 @@
       }
     ],
     "millsfield:images_texts": [
-      "SFO\nHeLICOPTeR\nTHE BEELINE TO YOUR AIRLINE\nFLIGHT GUIDE \u0026 SCHEDULE\nEFFECTIVE JUNE 1, 1976\nSFO"
+      "SFO\nHeLICOPTeR\nTHE BEELINE TO YOUR AIRLINE\nFLIGHT GUIDE & SCHEDULE\nEFFECTIVE JUNE 1, 1976\nSFO"
     ],
     "millsfield:images_texts_ids": [
       1527838057
@@ -321,19 +321,21 @@
     "sfomuseum:primary_image": 1,
     "src:geom": "sfomuseum",
     "wof:belongsto": [
-      1511214223,
       1511937265,
       102527513,
       102191575,
       85633793,
-      1511213425,
       85922583,
       102087579,
-      1511214277,
-      1511214203,
-      85688637
+      85688637,
+      1159162825,
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
     "wof:country": "US",
     "wof:created": 1578952190,
     "wof:depicts": [
@@ -342,28 +344,26 @@
       102527513,
       1511937265
     ],
-    "wof:geomhash": "bd906905ce4be6c0651c90b0fc24804c",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "arcade_id": 1511213425,
-        "building_id": 1511214277,
         "campus_id": 102527513,
-        "concourse_id": 1511214223,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1527838057,
         "image_id": 1527838057,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
-        "media_id": 1527838057,
         "neighbourhood_id": -1,
-        "region_id": 85688637,
-        "venue_id": 1511937265,
-        "wing_id": 1511214203
+        "object_id": 1511937265,
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1527838057,
-    "wof:lastmodified": 1788449977,
+    "wof:lastmodified": 1798577164,
     "wof:name": "timetable: SFO Helicopter Airlines",
     "wof:parent_id": 1511937265,
     "wof:placetype": "custom",
@@ -376,10 +376,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.386155,
-    37.616358,
-    -122.386155,
-    37.616358
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Point","coordinates":[-122.386155,37.616358]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

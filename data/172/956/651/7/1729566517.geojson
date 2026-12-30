@@ -10,14 +10,14 @@
     "edtf:date": "1961",
     "edtf:inception": "1961",
     "geom:area": 0,
-    "geom:bbox": "-122.386155,37.616357,-122.386155,37.616357",
-    "geom:latitude": 37.616357,
-    "geom:longitude": -122.386155,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "XX",
     "media:fingerprint": "a479c1e425c14ded4b2bee5fd97ae56d7df125af",
     "media:imagehash_avg": "a:fff90111a98d8181",
     "media:imagehash_diff": "d:69437b6b49391953",
-    "media:imagetext": "EFFECTIVE DATE, 1st DECEMBER: 1961\nQANTAS\ntimetable\nschedules \u0026 fares\nAUSTRALIA'S ROUND-THE-WORLD AIRLINE",
+    "media:imagetext": "EFFECTIVE DATE, 1st DECEMBER: 1961\nQANTAS\ntimetable\nschedules & fares\nAUSTRALIA'S ROUND-THE-WORLD AIRLINE",
     "media:imagetext_created": 1787954580,
     "media:imagetext_source": "com.apple.visionkit.VNImageRequestHandler#Version 26.6.2 (Build 25G83)",
     "media:medium": "image",
@@ -163,7 +163,7 @@
       }
     ],
     "millsfield:images_texts": [
-      "EFFECTIVE DATE, 1st DECEMBER: 1961\nQANTAS\ntimetable\nschedules \u0026 fares\nAUSTRALIA'S ROUND-THE-WORLD AIRLINE"
+      "EFFECTIVE DATE, 1st DECEMBER: 1961\nQANTAS\ntimetable\nschedules & fares\nAUSTRALIA'S ROUND-THE-WORLD AIRLINE"
     ],
     "millsfield:images_texts_ids": [
       1729566517
@@ -309,19 +309,21 @@
     "src:geom": "sfomuseum",
     "wof:belongsto": [
       85688637,
-      1511214277,
       102087579,
-      1511214223,
       85922583,
       102527513,
       102191575,
       85633793,
       1729564859,
-      1511213425,
-      1511214207
+      1159162825,
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "XX",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1607090651,
     "wof:depicts": [
       1729564859,
@@ -329,28 +331,26 @@
       1159287479,
       1159285043
     ],
-    "wof:geomhash": "30c8a918561c84bb2daa2b97fc7c5353",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "arcade_id": 1511213425,
-        "building_id": 1511214277,
         "campus_id": 102527513,
-        "concourse_id": 1511214223,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1729566517,
         "image_id": 1729566517,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
-        "media_id": 1729566517,
         "neighbourhood_id": -1,
-        "region_id": 85688637,
-        "venue_id": 1729564859,
-        "wing_id": 1511214207
+        "object_id": 1729564859,
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1729566517,
-    "wof:lastmodified": 1788450305,
+    "wof:lastmodified": 1798577178,
     "wof:name": "timetable: Qantas Airways",
     "wof:parent_id": 1729564859,
     "wof:placetype": "custom",
@@ -363,10 +363,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -122.386155,
-    37.616357,
-    -122.386155,
-    37.616357
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Point","coordinates":[-122.386155,37.616357]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

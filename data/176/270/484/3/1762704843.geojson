@@ -8,10 +8,10 @@
     "date:inception_upper": "1959-12-31",
     "edtf:cessation": "195X",
     "edtf:inception": "195X",
-    "geom:area": 2.477324999997507e-7,
-    "geom:bbox": "-122.386472,37.616105,-122.385834,37.616611",
-    "geom:latitude": 37.61635756125121,
-    "geom:longitude": -122.38615532866096,
+    "geom:area": 0,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "media:fingerprint": "6aa32787024b47d033da33672a11dcf295cd9349",
     "media:imagehash_avg": "a:fffffcf80f010000",
     "media:imagehash_diff": "d:195965737c4f1373",
@@ -172,7 +172,7 @@
     ],
     "millsfield:images_texts": [
       "S Domi",
-      "Delta\nRIR LINES\nDelta-C\u0026S Air Lines Golden Crown DC-7's\nare the world's fastest airliners. This luxurious\ntransport, seating 69 passengers cruises at\n365 miles per hour at 25,000 feet; has a top\nspeed of 410 miles per hour.\nAIR MAIL\n4¢\nFIRST CLASS\nPOST CARD\n- Liho U.S. A. T106-500M\n2015.166.0613"
+      "Delta\nRIR LINES\nDelta-C&S Air Lines Golden Crown DC-7's\nare the world's fastest airliners. This luxurious\ntransport, seating 69 passengers cruises at\n365 miles per hour at 25,000 feet; has a top\nspeed of 410 miles per hour.\nAIR MAIL\n4¢\nFIRST CLASS\nPOST CARD\n- Liho U.S. A. T106-500M\n2015.166.0613"
     ],
     "millsfield:images_texts_ids": [
       1762704843,
@@ -325,9 +325,13 @@
       85922583,
       1762685371,
       85688637,
-      1159160869
+      1729828959,
+      554784711
     ],
-    "wof:country": "XY",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1641348053,
     "wof:depicts": [
       1159284261,
@@ -335,27 +339,26 @@
       1159287931,
       1762685371
     ],
-    "wof:geomhash": "ed7c2ab3547fc3916b5edc33488deaa7",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1762704843,
         "image_id": 1762704843,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762685371,
-        "region_id": 85688637,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1762704843,
-    "wof:lastmodified": 1788450523,
+    "wof:lastmodified": 1798577187,
     "wof:name": "postcard: Delta Air Lines, Douglas DC-7",
     "wof:parent_id": 1762685371,
     "wof:placetype": "custom",
@@ -367,10 +370,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.386472,
-    37.616105,
-    -122.385834,
-    37.616611
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Polygon","coordinates":[[[-122.386472,37.616318],[-122.386435,37.616233],[-122.386376,37.616178],[-122.386301,37.616131],[-122.386161,37.616105],[-122.386022,37.616131],[-122.385914,37.616186],[-122.385855,37.616267],[-122.385834,37.616369],[-122.385871,37.616467],[-122.385941,37.616543],[-122.386054,37.616603],[-122.386183,37.616611],[-122.386306,37.616573],[-122.386419,37.616509],[-122.386467,37.616411],[-122.386472,37.616318]]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

@@ -9,9 +9,9 @@
     "edtf:cessation": "2003",
     "edtf:inception": "2003",
     "geom:area": 0,
-    "geom:bbox": "116.586155,40.068469,116.586155,40.068469",
-    "geom:latitude": 40.068469,
-    "geom:longitude": 116.586155,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "CN",
     "media:fingerprint": "87975fad1ef023e3e924da9f85216630b8eb032d",
     "media:imagehash_avg": "a:0000007b7367ff7f",
@@ -287,14 +287,7 @@
     "sfomuseum:primary_image": 1,
     "src:geom": "sfomuseum",
     "wof:belongsto": [
-      102550367,
-      102191569,
-      85632695,
-      1108732371,
-      136253041,
-      102027745,
       1762760977,
-      85669727,
       102527513,
       1159162825,
       102191575,
@@ -302,9 +295,13 @@
       102087579,
       85922583,
       85688637,
-      1159160869
+      1729828959,
+      554784711
     ],
-    "wof:country": "CN",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1649404764,
     "wof:depicts": [
       1762760977,
@@ -316,39 +313,26 @@
       1159289425,
       102550367
     ],
-    "wof:geomhash": "4d14a4763c5b60b5e00e016704c9061e",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "campus_id": 102550367,
-        "continent_id": 102191569,
-        "country_id": 85632695,
-        "county_id": 1108732371,
-        "custom_id": 1763444271,
-        "empire_id": 136253041,
-        "image_id": 1763444271,
-        "locality_id": 102027745,
-        "object_id": 1762760977,
-        "region_id": 85669727
-      },
-      {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1763444271,
         "image_id": 1763444271,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1762760977,
-        "region_id": 85688637,
-        "wing_id": 1159160869
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1763444271,
-    "wof:lastmodified": 1788451189,
+    "wof:lastmodified": 1798577212,
     "wof:name": "slide: China Southern Airlines, Airbus A340, Beijing Capital International Airport (PEK)",
     "wof:parent_id": 1762760977,
     "wof:placetype": "custom",
@@ -360,10 +344,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    116.586155,
-    40.068469,
-    116.586155,
-    40.068469
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[116.586155,40.068469]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

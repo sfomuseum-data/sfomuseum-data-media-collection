@@ -10,14 +10,14 @@
     "edtf:date": "195x",
     "edtf:inception": "195X",
     "geom:area": 0,
-    "geom:bbox": "-122.386155,37.616357,-122.386155,37.616357",
-    "geom:latitude": 37.616357,
-    "geom:longitude": -122.386155,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "AU",
     "media:fingerprint": "edd7902749ccddea68c70828fe246ae2b1ff9303",
     "media:imagehash_avg": "a:ffffffff20000000",
     "media:imagehash_diff": "d:f0f8a0d8cce6f3e8",
-    "media:imagetext": "SANTAS\n** HONG-KONG — MANILA\n**+ SINGAPORE — DJAKARTA -\n* * EUROPE — MIDDLE EAST — INDIA\n* ** SOUTH AFRICA — MAURITIUS -\nTOKYO\n• NEW GUINEA →\u003e\u003e\nFIJI —\n- HAWAII — U.S.A. —\n- CANADA →\u003e\nSOUTH PACIFIC ISLANDS:\n- NEW ZEALAND ÷\nSANTAS",
+    "media:imagetext": "SANTAS\n** HONG-KONG — MANILA\n**+ SINGAPORE — DJAKARTA -\n* * EUROPE — MIDDLE EAST — INDIA\n* ** SOUTH AFRICA — MAURITIUS -\nTOKYO\n• NEW GUINEA →>>\nFIJI —\n- HAWAII — U.S.A. —\n- CANADA →>\nSOUTH PACIFIC ISLANDS:\n- NEW ZEALAND ÷\nSANTAS",
     "media:imagetext_created": 1787962896,
     "media:imagetext_source": "com.apple.visionkit.VNImageRequestHandler#Version 26.6.2 (Build 25G83)",
     "media:mimetype": "image/tiff",
@@ -121,7 +121,7 @@
     ],
     "millsfield:images_texts": [
       "Fly QANTAS To AUSTRALIA - NEW ZEALAND\nAUSTRALIA'S OVERSEAS ALRLINE\n(WITH TEAL).\nTHE ONLY TRANSPACIFIC SUPER-CONSTEL\n•LATION SERVICE\nQANTAS",
-      "SANTAS\n** HONG-KONG — MANILA\n**+ SINGAPORE — DJAKARTA -\n* * EUROPE — MIDDLE EAST — INDIA\n* ** SOUTH AFRICA — MAURITIUS -\nTOKYO\n• NEW GUINEA →\u003e\u003e\nFIJI —\n- HAWAII — U.S.A. —\n- CANADA →\u003e\nSOUTH PACIFIC ISLANDS:\n- NEW ZEALAND ÷\nSANTAS"
+      "SANTAS\n** HONG-KONG — MANILA\n**+ SINGAPORE — DJAKARTA -\n* * EUROPE — MIDDLE EAST — INDIA\n* ** SOUTH AFRICA — MAURITIUS -\nTOKYO\n• NEW GUINEA →>>\nFIJI —\n- HAWAII — U.S.A. —\n- CANADA →>\nSOUTH PACIFIC ISLANDS:\n- NEW ZEALAND ÷\nSANTAS"
     ],
     "millsfield:images_texts_ids": [
       1763441593,
@@ -266,22 +266,21 @@
     "sfomuseum:primary_image": 0,
     "src:geom": "sfomuseum",
     "wof:belongsto": [
-      1511213371,
-      1511214277,
       102527513,
-      1511214205,
       102191575,
       85633793,
       102087579,
       85922583,
       1729564021,
       85688637,
-      1511214207,
-      102191583,
-      85632793,
-      136253039
+      1159162825,
+      1729828959,
+      554784711
     ],
-    "wof:country": "AU",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1649404138,
     "wof:depicts": [
       1729564021,
@@ -289,37 +288,26 @@
       1159291139,
       1159293697
     ],
-    "wof:geomhash": "30c8a918561c84bb2daa2b97fc7c5353",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "arcade_id": 1511213371,
-        "building_id": 1511214277,
         "campus_id": 102527513,
-        "concourse_id": 1511214205,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1763441597,
         "image_id": 1763441597,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1729564021,
-        "region_id": 85688637,
-        "venue_id": 1729564021,
-        "wing_id": 1511214207
-      },
-      {
-        "continent_id": 102191583,
-        "country_id": 85632793,
-        "custom_id": 1763441597,
-        "empire_id": 136253039,
-        "image_id": 1763441597,
-        "object_id": 1729564021,
-        "venue_id": 1729564021
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1763441597,
-    "wof:lastmodified": 1788451144,
+    "wof:lastmodified": 1798577210,
     "wof:name": "straight edge: Qantas Empire Airways, Lockheed L-1049 Super Constellation",
     "wof:parent_id": 1729564021,
     "wof:placetype": "custom",
@@ -331,10 +319,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    -122.386155,
-    37.616357,
-    -122.386155,
-    37.616357
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"Point","coordinates":[-122.386155,37.616357]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

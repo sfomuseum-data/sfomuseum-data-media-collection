@@ -10,9 +10,9 @@
     "edtf:date": "2001",
     "edtf:inception": "2001",
     "geom:area": 0,
-    "geom:bbox": "7.267284,49.945918,7.267284,49.945918",
-    "geom:latitude": 49.945918,
-    "geom:longitude": 7.267284,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "",
     "media:fingerprint": "ecf09a78a96ccea1f1562701e89babacbc3e32a5",
     "media:imagehash_avg": "a:00fffffffe0c0000",
@@ -306,15 +306,13 @@
       85922583,
       1511926539,
       85688637,
-      1159160869,
-      102549057,
-      102191581,
-      85633111,
-      102063601,
-      101907073,
-      85682491
+      1729828959,
+      554784711
     ],
-    "wof:country": "",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1649404568,
     "wof:depicts": [
       1511926539,
@@ -325,38 +323,26 @@
       1159289421,
       1159288417
     ],
-    "wof:geomhash": "44be089feec7c5122a95ff58a62cb165",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "building_id": -1,
         "campus_id": 102527513,
         "collection_id": 1159162825,
-        "concourse_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1763443439,
         "image_id": 1763443439,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
         "neighbourhood_id": -1,
         "object_id": 1511926539,
-        "region_id": 85688637,
-        "wing_id": 1159160869
-      },
-      {
-        "campus_id": 102549057,
-        "continent_id": 102191581,
-        "country_id": 85633111,
-        "county_id": 102063601,
-        "custom_id": 1763443439,
-        "image_id": 1763443439,
-        "locality_id": 101907073,
-        "object_id": 1511926539,
-        "region_id": 85682491
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1763443439,
-    "wof:lastmodified": 1788451175,
+    "wof:lastmodified": 1798577212,
     "wof:name": "slide: Emirates, Airbus A330-200, Frankfurt Airport (FRA)",
     "wof:parent_id": 1511926539,
     "wof:placetype": "custom",
@@ -368,10 +354,10 @@
     "wof:supersedes": []
   },
   "bbox": [
-    7.267284,
-    49.945918,
-    7.267284,
-    49.945918
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[7.267284,49.945918]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }

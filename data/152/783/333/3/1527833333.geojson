@@ -10,14 +10,14 @@
     "edtf:date": "1962-07-02",
     "edtf:inception": "1962-07-02",
     "geom:area": 0,
-    "geom:bbox": "-157.859944,21.308822,-74.871618,43.408777",
-    "geom:latitude": 32.3587995,
-    "geom:longitude": -116.365781,
+    "geom:bbox": "-122.373853,37.619394,-122.373853,37.619394",
+    "geom:latitude": 37.619394,
+    "geom:longitude": -122.373853,
     "iso:country": "XX",
     "media:fingerprint": "dcb7591b353102ad037588a6fbfcf61d31940cc9",
     "media:imagehash_avg": "a:fdb0891f1f1f139f",
     "media:imagehash_diff": "d:7171597379777777",
-    "media:imagetext": "400\nSAICA,\nCLIPPER CLUB\nJUL 2\n→\n2=RM\nPAN AMERICAN\nLIBERTY FOR ALL\nPRORT\nAl\nCILITY\nFAN AMERICAN\n100,000TH\nTRANSATLANTIC FLIGHT\n1939\n1962\nMr. W. M. Bush\nCastle \u0026 Cooke,\nInc.\nHonolulu, Hawaii",
+    "media:imagetext": "400\nSAICA,\nCLIPPER CLUB\nJUL 2\n→\n2=RM\nPAN AMERICAN\nLIBERTY FOR ALL\nPRORT\nAl\nCILITY\nFAN AMERICAN\n100,000TH\nTRANSATLANTIC FLIGHT\n1939\n1962\nMr. W. M. Bush\nCastle & Cooke,\nInc.\nHonolulu, Hawaii",
     "media:imagetext_created": 1787949581,
     "media:imagetext_source": "com.apple.visionkit.VNImageRequestHandler#Version 26.6.2 (Build 25G83)",
     "media:medium": "image",
@@ -172,7 +172,7 @@
       }
     ],
     "millsfield:images_texts": [
-      "400\nSAICA,\nCLIPPER CLUB\nJUL 2\n→\n2=RM\nPAN AMERICAN\nLIBERTY FOR ALL\nPRORT\nAl\nCILITY\nFAN AMERICAN\n100,000TH\nTRANSATLANTIC FLIGHT\n1939\n1962\nMr. W. M. Bush\nCastle \u0026 Cooke,\nInc.\nHonolulu, Hawaii",
+      "400\nSAICA,\nCLIPPER CLUB\nJUL 2\n→\n2=RM\nPAN AMERICAN\nLIBERTY FOR ALL\nPRORT\nAl\nCILITY\nFAN AMERICAN\n100,000TH\nTRANSATLANTIC FLIGHT\n1939\n1962\nMr. W. M. Bush\nCastle & Cooke,\nInc.\nHonolulu, Hawaii",
       "-3.7. 62-11\nN330\n2012.140\n8"
     ],
     "millsfield:images_texts_ids": [
@@ -323,20 +323,22 @@
       "flightcover-address-sent"
     ],
     "wof:belongsto": [
-      1511214215,
       1511953783,
       102527513,
       102191575,
       85633793,
-      1511213159,
       85922583,
       102087579,
-      1511214277,
-      1511214203,
-      85688637
+      85688637,
+      1159162825,
+      1729828959,
+      554784711
     ],
     "wof:breaches": [],
-    "wof:country": "XX",
+    "wof:controlled": [
+      "wof:hierarchy"
+    ],
+    "wof:country": "US",
     "wof:created": 1578951445,
     "wof:depicts": [
       1159289619,
@@ -344,28 +346,26 @@
       1159284989,
       1159293593
     ],
-    "wof:geomhash": "3ec828fce2d456b0ac9cd5d636061520",
+    "wof:geomhash": "0fec56767953f56e010f3c5c18ce9b1c",
     "wof:hierarchy": [
       {
-        "arcade_id": 1511213159,
-        "building_id": 1511214277,
         "campus_id": 102527513,
-        "concourse_id": 1511214215,
+        "collection_id": 1159162825,
         "continent_id": 102191575,
         "country_id": 85633793,
         "county_id": 102087579,
         "custom_id": 1527833333,
         "image_id": 1527833333,
+        "liminal_id": 1729828959,
         "locality_id": 85922583,
-        "media_id": 1527833333,
         "neighbourhood_id": -1,
-        "region_id": 85688637,
-        "venue_id": 1511953783,
-        "wing_id": 1511214203
+        "object_id": 1511953783,
+        "postalcode_id": 554784711,
+        "region_id": 85688637
       }
     ],
     "wof:id": 1527833333,
-    "wof:lastmodified": 1788449905,
+    "wof:lastmodified": 1798577161,
     "wof:name": "airmail flight cover: Pan American World Airways, 100,000th Transatlantic Flight",
     "wof:parent_id": 1511953783,
     "wof:placetype": "custom",
@@ -386,10 +386,10 @@
     "wof:tags": []
   },
   "bbox": [
-    -157.859944,
-    21.308822,
-    -74.871618,
-    43.408777
+    -122.373853,
+    37.619394,
+    -122.373853,
+    37.619394
   ],
-  "geometry": {"type":"MultiPoint","coordinates":[[-157.859944,21.308822],[-74.871618,43.408777]]}
+  "geometry": {"type":"Point","coordinates":[-122.373853,37.619394]}
 }
